@@ -1,0 +1,14 @@
+[
+  {
+    "_help": "Optional. Add papers here that the automatic sources miss (or to override their details). Delete this example entry. Matching DOIs/titles override auto-fetched data.",
+    "title": "Example: A manually added working paper",
+    "authors": ["Your Full Name", "Co Author"],
+    "venue": "Working paper",
+    "year": 2026,
+    "type": "preprint",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "selected": false
+  }
+]

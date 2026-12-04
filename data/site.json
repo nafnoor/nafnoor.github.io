@@ -1,0 +1,109 @@
+{
+  "name": "Nafisa Noor",
+  "title": "Data Engineer · M.Sc in Computer Science",
+  "affiliation": "Ontario Tech University",
+  "location": "Dhaka, Bangladesh",
+  "photo": "assets/me.jpeg",
+  "cv": "",
+  "highlight_author": [
+    "Nafisa Noor"
+  ],
+  "links": {
+    "email": "nafisanoor06@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nafisa-noor-7114a91b0/",
+    "github": "https://github.com/nafnoor",
+    "twitter": ""
+  },
+  "publications_sources": {
+    "_help": "Fill in any of these. A GitHub Action fetches your papers from them every week and writes data/publications.json.",
+    "orcid": "0000-0000-0000-0000",
+    "openalex_author_id": "",
+    "semantic_scholar_author_id": "",
+    "exclude_dois": [],
+    "exclude_titles": []
+  },
+  "about": [
+    "I'm a Data Engineer with 2+ years of experience in building automated ETL pipelines, Apache Airflow DAGs, and multi-database monitoring solutions in the healthcare sector.",
+    "Currently pursuing my M.Sc in Computer Science at Ontario Tech University. My research focuses on Automated Bug Detection, Human Computer Interaction, and Building Educational Games. Additionally, I serve as both a Teaching Assistant and Graduate Research Assistant at OTU."
+  ],
+  "news": [
+    {
+      "date": "Jan 2027",
+      "text": "Started working as a Graduate Research Assistant at Ontario Tech University."
+    },
+    {
+      "date": "Jan 2027",
+      "text": "Started working as a Teaching Assistant at Ontario Tech University."
+    },
+    {
+      "date": "Jan 2027",
+      "text": "Started my MSc in Computer Science at  at Ontario Tech University."
+    },
+    {
+      "date": "May 2024",
+      "text": "Started working at Praava Health Bangladesh Ltd. as an Intern."
+    }
+  ],
+  "teaching": [
+    {
+      "role": "Teaching Assistant",
+      "course": "",
+      "institution": "Ontario Tech University",
+      "period": "Winter 2027",
+      "details": ""
+    }
+  ],
+  "experience": [
+    {
+      "position": "Data Engineer",
+      "organization": "Praava Health Bangladesh Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "period": "March 2025 – December 2026",
+      "details": [
+        "Built Apache Airflow DAGs on the data warehouse to deliver data for the BI team, revenue tracking, and call center operations."
+      ]
+    },
+    {
+      "position": "Junior Software Engineer",
+      "organization": "Praava Health Bangladesh Ltd.",
+      "location": "Dhaka, Bangladesh",
+      "period": "September 2024 - February 2025",
+      "details": [
+        "Collaborated with teams to develop and maintain healthcare software solutions.",
+        "Participated in system debugging, software enhancements, and implementation of solutions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Unauthorized Software Detection",
+      "description": "The project was about detecting unauthorized software in labs. Built a Python-based system that fetches all installed software from a PC, and flags any unauthorized ones.",
+      "tags": [
+        "Python",
+        "Google API"
+      ],
+      "link": "https://github.com/nafnoor/unauthorized-software-detection",
+      "image": ""
+    },
+    {
+      "title": "Automated Fire Alarm and Fire Disposal System",
+      "description": "The Autonomous Fire Alarm and Fire Suppression System is an advanced safety solution that detects and extinguishes fires and alerts users via SMS and a local alarm on the Blynk app ",
+      "tags": [
+        "Sensor",
+        "Micro Controller"
+      ],
+      "link": "https://github.com/nafnoor/AutomatedFireAlarm-FireDisposalSystem",
+      "image": ""
+    },
+  {
+      "title": "Heart Disease Prediction using Machine Learning",
+      "description": "The project was on Heart Disease Prediction using Machine Learning, where we aimed to identify patients at risk of heart disease based on their medical history and clinical features like age, blood pressure, cholesterol, and ECG results. The project demonstrated how machine learning can support early detection and assist healthcare professionals in improving patient care.",
+      "tags": [
+        "Python",
+        "Machine Learning"
+      ],
+      "link": "https://github.com/nafnoor/heart-disease-prediction",
+      "image": ""
+    }
+  ]
+}
